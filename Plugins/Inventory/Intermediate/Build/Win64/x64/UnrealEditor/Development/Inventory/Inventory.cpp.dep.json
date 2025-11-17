@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\source\\inventory\\private\\inventory.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\intermediate\\build\\win64\\x64\\inventoryplugineditor\\development\\unrealed\\sharedpch.unrealed.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\inventory\\definitions.inventory.h",
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\source\\inventory\\public\\inventory.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\source\\inventory\\private\\items\\inv_inventoryitem.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\intermediate\\build\\win64\\x64\\inventoryplugineditor\\debuggame\\unrealed\\sharedpch.unrealed.project.nonoptimized.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\intermediate\\build\\win64\\x64\\unrealeditor\\debuggame\\inventory\\definitions.inventory.h",
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\source\\inventory\\public\\items\\inv_inventoryitem.h",
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\source\\inventory\\public\\items\\manifest\\inv_itemmanifest.h",
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\source\\inventory\\public\\types\\inv_gridtypes.h",
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\intermediate\\build\\win64\\unrealeditor\\inc\\inventory\\uht\\inv_gridtypes.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\coreuobject\\public\\structutils\\instancedstruct.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\coreuobject\\public\\structutils\\structutils.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\coreuobject\\uht\\instancedstruct.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\gameplaytags\\classes\\gameplaytagcontainer.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\core\\public\\misc\\comparisonutility.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplaytags\\uht\\gameplaytagcontainer.generated.h",
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\intermediate\\build\\win64\\unrealeditor\\inc\\inventory\\uht\\inv_itemmanifest.generated.h",
+            "c:\\users\\michael\\documents\\unreal projects\\inventoryplugin\\plugins\\inventory\\intermediate\\build\\win64\\unrealeditor\\inc\\inventory\\uht\\inv_inventoryitem.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\net\\unrealnetwork.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\net\\core\\public\\net\\core\\propertyconditions\\propertyconditions.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

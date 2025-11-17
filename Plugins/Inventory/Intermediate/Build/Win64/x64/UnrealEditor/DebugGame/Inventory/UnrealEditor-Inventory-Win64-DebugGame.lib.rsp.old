@@ -1,0 +1,31 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-Inventory-Win64-DebugGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Intermediate/Build/Win64/x64/InventoryPluginEditor/DebugGame/UnrealEd/SharedPCH.UnrealEd.Project.NonOptimized.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Module.Inventory.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inventory.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_Highlightable.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_HighlightableStaticMesh.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_InventoryComponent.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_FastArray.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_InventoryStatics.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_InventoryItem.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_ItemTags.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_ItemComponent.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_ItemManifest.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_PlayerController.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_GridTypes.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_HUDWidget.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_InfoMessage.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_GridSlot.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_InventoryBase.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_InventoryGrid.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_SpatialInventory.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Inv_WidgetUtils.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/Default.rc2.res"
+/OUT:"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Inventory/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/Inventory/UnrealEditor-Inventory-Win64-DebugGame.lib"

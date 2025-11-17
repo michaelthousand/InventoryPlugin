@@ -1,0 +1,16 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-RiderDebuggerSupport-Win64-DebugGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/RiderDebuggerSupport/Module.RiderDebuggerSupport.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/RiderDebuggerSupport/BlueprintStackGetter.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/RiderDebuggerSupport/DebugLogger.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/RiderDebuggerSupport/RiderDebuggerSupport.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/RiderDebuggerSupport/UnrealFunctions.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/RiderDebuggerSupport/WideStringWrapper.cpp.obj"
+"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/RiderDebuggerSupport/Default.rc2.res"
+/OUT:"C:/Users/Michael/Documents/Unreal Projects/InventoryPlugin/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/RiderDebuggerSupport/UnrealEditor-RiderDebuggerSupport-Win64-DebugGame.lib"
